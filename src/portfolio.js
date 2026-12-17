@@ -23,7 +23,7 @@ const greeting = {
   username: "Ashley Lawton",
   title: "Hi all, I'm Ashley",
   subTitle: emoji(
-    "A passionate Frontend Web Developer 🚀 with experience building Web and Mobile applications with JavaScript / SvelteJS / Nodejs / Vanilla / Supabase / TurnKey Linux and some other cool libraries and frameworks."
+    "A passionate Frontend Web Developer 🚀 with experience building Web applications with JavaScript / Vanilla / MariaDB / TurnKey Linux / Supabase / Nodejs and a strong foundation in problem-solving to build on."
   ),
   resumeLink:
     "https://docs.google.com/document/d/1JVnnvtOrV1S9K4gkZsy6fuow6WTIv_-TL_u5Ev5BOjg/edit?usp=sharing", // Set to empty to hide the button
@@ -49,16 +49,12 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "WEB DEVELOPER WHO WANTS TO KEEP CODING",
+  subTitle: "WEB DEVELOPER WHO WANTS TO CODE TO MASTER MY SKILLS",
   skills: [
-    emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web applications"
-    ),
+    emoji("⚡ Develop highly interactive Front end / User Interfaces for your web applications"),
     emoji("⚡ Write efficient and thoughtful code to maximize user experience"),
     emoji("⚡ Collaborate effectively to create an environment of learning and productivity"),
-    emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
-    )
+    emoji("⚡ Quality assurance and willingness to learn new technologies and frameworks"),
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -80,6 +76,10 @@ https://fontawesome.com/icons?d=gallery */
     {
       skillName: "sql-database",
       fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "mariadb",
+      fontAwesomeClassname: "fa fa-mariadb"
     },
     {
       skillName: "nodejs",
@@ -123,7 +123,7 @@ const techStack = {
     },
     {
       Stack: "Backend",
-      progressPercentage: "50%"
+      progressPercentage: "60%"
     },
     {
       Stack: "Programming",
@@ -180,6 +180,22 @@ const bigProjects = {
   title: "Personal Projects",
   subtitle: "SOME PERSONAL PROJECTS THAT I CREATED",
   projects: [
+    {
+      image: require("./assets/images/jigsaw-jam-home.png"),
+      projectName: "Jigsaw Jam",
+      projectDesc: "A jigsaw puzzle responsive website game with an immersive responsive frontend experience based on an sql database featuring a login system. Database is not hosted but uses mariadb and can be hosted on a local server.",
+      footerLink: [
+        {
+          name: "Visit Figma",
+          url: "https://www.figma.com/design/u3X6qcQIWADHjDMIcPqrdG/%22Jigsaw-Jam%22---Capstone?node-id=0-1&t=MTiNiiNw6v8TaQ8u-1"
+        },
+        {
+          name: "Visit Github",
+          url: "https://github.com/hellothisisme123/Jigsaw-Jam"
+        }
+        //  you can add extra buttons here.
+      ]
+    },
     {
       image: require("./assets/images/Rock.png"),
       projectName: "Rock Paper Scissors",
